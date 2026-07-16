@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureWeb Manager</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SecureWeb Manager</h1>
+            <nav>
+                <button onclick="showModule('registro')">Registro</button>
+                <button onclick="showModule('login')">Login</button>
+                <button onclick="showModule('dashboard')">Dashboard</button>
+                <button onclick="showModule('encriptacion')">Encriptación</button>
+                <button onclick="showModule('regex')">Motor Regex</button>
+            </nav>
+        </header>
+        
+        <main id="content">
+            <!-- Aquí se cargarán los módulos dinámicamente -->
+        </main>
+    </div>
+
+    <script src="validaciones.js"></script>
+    <script src="cookies.js"></script>
+    <script src="storage.js"></script>
+    <script src="seguridad.js"></script>
+    <script src="dashboard.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
